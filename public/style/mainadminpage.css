@@ -1,0 +1,34 @@
+.maincard{
+    width: 80%;
+    margin-left: 10%;
+}
+.photo{
+    text-align: center;
+}
+.title{
+    text-align: center;
+    color: hsl(158, 90%, 45%);
+    margin-top: 8px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.horowimage{
+    width:90%;
+    height: 190px;
+    margin-top: 25px;
+    margin-bottom: 60px;
+    box-shadow: 2px 1px 1px #0CDA90;
+    border-radius: 50%;
+}
+.row{
+    margin-left: 200px;
+    text-align: center;
+}
+.lineato{
+    width: 50%;
+    margin-top:35px;
+    margin-left: 25%;
+    background-color: #000;
+}
+.text{
+    font-family: 'Courier New', Courier, monospace;
+}

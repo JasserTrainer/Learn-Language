@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>U-Learn | Select Time</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="all,follow">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6" crossorigin="anonymous">
+    <!-- Google fonts-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,700&amp;font-display=swap">
+    <!-- theme stylesheet-->
+    <link rel="stylesheet" href="/style/mainstyle.css" id="theme-stylesheet">
+    <link rel="stylesheet" href="/style/learntime.css">
+  </head>
+  <body>
+    <!-- NAVBAR-->
+    <header class="header  header-animated">
+      <nav class="navbar navbar-expand-lg  navbar-light py-3">
+        <div class="container">
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                   <a class="" href="/"><img src="/images/uicon.jfif" alt="..." height="40" width="70"></a>
+                  </li>
+                <li class="" style="margin-left:30px ;">
+                <!-- Link--><a class=" " href="/" style="color: black; font-size: 20px; margin-top: 11px;">Home</a>
+              </li>
+              <li class="" style="margin-left:30px ;">
+                <!-- Link--><a class="" href="/contact" style="color: black; font-size: 20px; margin-top: 11px;">Contact us</a>
+              </li>
+              <li class=" mr-2" style="margin-left:30px ;">
+                <!-- Link--><a class="active" href="/courses" style="color: black; font-size: 20px; margin-top: 11px;">Languages</a>
+              </li>
+              <li class=" mr-2" style="margin-left:30px ;">
+                <a class="" href="<%= nnn %>"style="color: black; font-size: 20px; margin-top: 11px;"><%= mmm %></a>
+              </li>
+              <li class=" mr-2" style="margin-left:30px ;">
+                <!-- Link--><a class="" href="<%= routes %> "style="color: black; font-size: 20px; margin-top: 11px;"><%= text %></a>
+              </li> 
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <section class="sectionwind">
+      <div class="row">
+      <ul id="progressbar">
+        <li class="active" id="account"><strong>Step 1</strong></li>
+        <li class="active"  id="personal"><strong>Step 2</strong></li>
+        <li id="payment"><strong>Step 3</strong></li>
+        <li id="confirm"><strong>Step 4</strong></li>
+    </ul>
+  </div>
+    </section>
+    <form action="/step2" method="POST">
+    <!-- THE FIRST SECTION-->
+    <section class="py-5 bg-light">
+        <h5 class="title">How Many Time Will You Devote To This ?</h5>
+        <hr class="lineato">
+        <div class="centered">
+          <div class="row hakai">
+            <a class="col-3 roundbutton" onclick="decrement()">-</a>
+            <input class="col-6 time" name="test1" id="days" value="10" class="time" />
+            <a class="col-3 roundbutton" onclick="increment()">+</a>
+          </div>
+          <h6 class="title">Days</h6>
+        </div>
+
+    </section>
+    <!--  THE SECOND SECTION SECTION-->
+    <section class="centered">
+      <div class="row hakai">
+        <a class="col-3 roundbutton" onclick="decrementMin()">-</a>
+        <input class="col-6 time" id="minutes" value="42"  name="test2" class="time" />
+        <a class="col-3 roundbutton" onclick="incrementMin()">+</a>
+      </div>
+      <h6 class="title">min/day</h6>
+      <div class="rowbutton">
+        <button class="col-3 eclipsebutton" type="reset">Back</button>
+        <button class="col-3 eclipsebutton" type="submit">Continue</button>
+      </div>
+    </section>
+  </form>
+    <script>
+      // ------------------------------------------------------- //
+      //   Inject SVG Sprite - 
+      //   see more here 
+      //   https://css-tricks.com/ajaxing-svg-sprite/
+      // ------------------------------------------------------ //
+      function injectSvgSprite(path) {
+      
+          var ajax = new XMLHttpRequest();
+          ajax.open("GET", path, true);
+          ajax.send();
+          ajax.onload = function(e) {
+          var div = document.createElement("div");
+          div.className = 'd-none';
+          div.innerHTML = ajax.responseText;
+          document.body.insertBefore(div, document.body.childNodes[0]);
+          }
+      } 
+      // this is set to BootstrapTemple website as you cannot 
+      // inject local SVG sprite (using only 'icons/orion-svg-sprite.svg' path)
+      // while using file:// protocol
+      // pls don't forget to change to your domain :)
+      injectSvgSprite('https://bootstraptemple.com/files/icons/orion-svg-sprite.svg'); 
+      function decrement(){
+        var s= document.getElementById("days");
+        var x=s.value;
+        if(x==0){
+
+        }else{
+          --x;
+        s.value = x;
+        }
+       
+      }
+      function increment(){
+        var s= document.getElementById("days");
+        var x=s.value;
+        ++x;
+        s.value = x;
+      }
+      function decrementMin(){
+        var s= document.getElementById("minutes");
+        var x=s.value;
+        if(x==0){
+
+        }else{
+        --x;
+        s.value = x;
+        }
+       
+      }
+      function incrementMin(){
+        var s= document.getElementById("minutes");
+        var x=s.value;
+        ++x;
+        s.value = x;
+      }
+    </script>
+    <!-- FontAwesome CSS - loading as last, so it doesn't block rendering-->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+  </body>
+</html>

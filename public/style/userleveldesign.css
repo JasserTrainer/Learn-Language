@@ -1,0 +1,108 @@
+.title{
+    text-align: center;
+    color: #0CDA90;
+    font-size: 32px;
+    margin-bottom: 22px;
+    margin-top: 45px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.lineato{
+    width: 70%;
+    margin-left: 60px;
+    margin-bottom: 20px;
+    background-color: #000;    
+}
+.eclipsebutton{
+    border-radius: 12px;
+    width: 50%;
+    margin-top: 45px;
+    border: solid 1px #C5C6C7;
+    text-align: center;
+    color: #000;
+    margin-left: 79px;
+    height: 31px;
+    margin-bottom: 15px;
+    background-color: #fff;
+}
+.eclipsebutton:hover{
+    background-color: lightgreen;
+}
+.rowbutton{
+    margin-top: 52px;
+    margin-left: 312px;
+}
+#progressbar li {
+    list-style-type: none;
+    font-size: 15px;
+    width: 25%;
+    float: left;
+    position: relative;
+    font-weight: 400
+}
+
+#progressbar #account:before {
+    font-family: FontAwesome;
+    content: "1";
+   text-align:center;   
+}
+
+#progressbar #personal:before {
+    font-family: FontAwesome;
+    content: "2";
+    text-align:center;
+}
+
+#progressbar #payment:before {
+    font-family: FontAwesome;
+    content: "3";
+    text-align:center;
+}
+
+#progressbar #confirm:before {
+    font-family: FontAwesome;
+    content: "4";
+    text-align:center;
+}
+
+#progressbar li:before {
+    width: 50px;
+    height: 50px;
+    line-height: 45px;
+    display: block;
+    font-size: 20px;
+    color: #ffffff;
+    background: lightgray;
+    border-radius: 50%;
+    margin: 0 auto 10px auto;
+    padding: 2px
+}
+
+#progressbar li:after {
+    content: '';
+    width: 100%;
+    height: 2px;
+    background: lightgray;
+    position: absolute;
+    left: 0;
+    top: 25px;
+    z-index: -1
+}
+.sectionwind{
+    width: 60%;
+    margin-top: 52px;
+    margin-left: 280px;
+}
+#progressbar li.active:before,
+#progressbar li.active:after {
+    background: #0CDA90;
+}
+.card{
+    border: none;
+    border-radius: 20px;
+    height: auto;
+    margin-bottom: 12px;
+    box-shadow: 1px 1px 5px #0CDA90;
+}
+.card:hover{
+    transform: scale(1.05);
+}

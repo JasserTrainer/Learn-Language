@@ -1,0 +1,12 @@
+.title{
+    text-align: center;
+    color: hsl(158, 90%, 45%);
+    margin-top: 8px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.linea{
+    width: 50%;
+    margin-left: 350px;
+    margin-top: 10px;
+    background-color: #000;
+}
